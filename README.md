@@ -79,3 +79,13 @@ SpendSight is built with a **Privacy-First** philosophy.
 *   **Local DB**: Your financial history stays on your disk.
 *   **Secure Secrets**: Your passwords are managed via `.env`, which is explicitly ignored by Git.
 *   **Ignored Data**: Your PDFs are explicitly ignored by Git via `.gitignore`.
+
+## 🕶️ Future Scope
+
+*   **Multi-bank support**: Extend the parser to support statements from other banks by adding modular parsing logic for different formats.
+*   **Improved categorization**: Enhance transaction classification using a hybrid approach combining merchant rules, historical categories, and LLM predictions.
+*   **Recurring expense detection**: Automatically identify subscriptions and recurring payments (e.g., OTT platforms, memberships, EMIs).
+*   **Spending anomaly alerts**: Detect unusually large or irregular transactions using simple statistical anomaly detection.
+*   **Budget tracking**: Allow users to define monthly budgets for categories and visualize overspending or savings trends.
+*   **Multi-month analysis**: Provide trend analysis across multiple months to help users understand long-term spending patterns.
+*   **Conversational finance assistant**: Add a simple chat interface to query personal spending insights using natural language.
